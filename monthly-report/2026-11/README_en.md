@@ -12,11 +12,13 @@
 
 ## The month at a glance
 
-1. **Industry**: the 10 companies gained 1,340 stars combined (out of about 43,000 at the end of October), a growth rate of 3.1%. Without Leju, newly tracked this month, the gain is 1,334, slightly more than October's 1,292. There were 242 new forks, 14% fewer than in October.
-2. **Companies**: Unitree led with +615. AgiBot rose from third to second (+470) on genie_sim. LimX was third with +98.
-3. **What grew**: the gain went to repositories you can use without special hardware. AgiBot's simulation platform genie_sim alone took 28%.
-4. **What didn't**: the 17 newly public repositories gained only 73 stars combined; the 8 of them that support dexterous hands and grippers gained 3.
-5. **Demand**: of Unitree's 23 user questions, 8 were about new robot models, mostly asking for model data such as joint parameters and CAD.
+1. **Industry**: the 10 companies gained 1,340 stars combined, a growth rate of 3.1%
+   - About 43,000 stars at the end of October; without Leju, newly tracked this month, the gain is 1,334, slightly more than October's 1,292
+   - 242 new forks, 14% fewer than in October
+2. **Companies**: Unitree first at +615; AgiBot second at +470 (on genie_sim, up from third in October); LimX third at +98
+3. **What grew**: repositories you can use without special hardware; AgiBot's simulation platform genie_sim alone took 28%
+4. **What didn't**: the 17 newly public repositories gained 73 stars combined; the 8 that support dexterous hands and grippers gained only 3
+5. **Demand**: 8 of Unitree's 23 user questions were about new robot models, mostly asking for model data such as joint parameters and CAD
 
 ## Stars by company
 
