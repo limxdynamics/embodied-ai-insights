@@ -20,7 +20,7 @@
 | **69%** | 宇树一家占这 8 家合计增量的比例 |
 | **约一半** | 增长榜前 14 的仓库中，基础模型 / VLA / 世界模型贡献的增量占比 |
 | **261 : 5** | 2 个随新品发布上线的新仓 star vs 其余 9 个当月新建仓库的 star 合计 |
-| **第 3 名** | LimX（含 FluxVLA）9 月 star 净增约 +143，排在宇树 846 与智元 181 之后 |
+| **第 3 名** | LimX（含 FluxVLA）9 月 star 净增 +134，排在宇树 846 与智元 181 之后 |
 
 ## 本月趋势
 
@@ -40,7 +40,7 @@
 
 ![9 月 star 净增与增速](images/star-growth-by-company-2026-09.png)
 
-> 宇树净增 846 居首，智元 181、LimX（含 FluxVLA）约 143 分列二三。星动纪元 +24、松延动力 +3，傅利叶 9 月 star 零增长。
+> 宇树净增 846 居首，智元 181、LimX（含 FluxVLA）134 分列二三。星动纪元 +24、松延动力 +3，傅利叶 9 月 star 零增长。
 
 ### 涨在哪些仓库
 
@@ -83,7 +83,7 @@
 | # | 仓库 | 企业 | 9 月 +star | 方向 |
 | --- | --- | --- | --- | --- |
 | 1 | [unifolm-wla](https://github.com/unitreerobotics/unifolm-wla) 🆕 | 宇树 | 199 | 人形基础模型 |
-| 2 | [FluxVLA](https://github.com/FluxVLA/FluxVLA) | LimX | ≈89 | VLA 工程平台 |
+| 2 | [FluxVLA](https://github.com/FluxVLA/FluxVLA) | LimX | 80 | VLA 工程平台 |
 | 3 | [unitree_mujoco](https://github.com/unitreerobotics/unitree_mujoco) | 宇树 | 73 | MuJoCo 仿真 |
 | 4 | [unitree_rl_lab](https://github.com/unitreerobotics/unitree_rl_lab) | 宇树 | 62 | RL 训练 |
 | 5 | [sonic_for_a3](https://github.com/AgibotTech/sonic_for_a3) 🆕 | 智元 | 62 | 人形全身控制 |
@@ -97,7 +97,7 @@
 | 13 | [genie_sim](https://github.com/AgibotTech/genie_sim) | 智元 | 44 | 仿真 |
 | 14 | [unitree_ros2](https://github.com/unitreerobotics/unitree_ros2) | 宇树 | 35 | ROS 2 |
 
-> 🆕 为 9 月新建仓库。榜单中 5 个是基础模型 / VLA / 世界模型，合计约 437 star，占榜单总增量的一半。
+> 🆕 为 9 月新建仓库。榜单中 5 个是基础模型 / VLA / 世界模型，合计 428 star，接近榜单总增量的一半。
 >
 > 本月版本发布：FluxVLA v0.1.5、宇树 unitree_sdk2_rs v0.2.0 / v0.3.0、智元 agillink_omnihand_sdk v1.1.9。
 
@@ -107,7 +107,7 @@
 
 ### 1. 开源重心转向具身基础模型
 
-- 增长榜前 14 个仓库中 5 个是基础模型、VLA 或世界模型，合计约 437 star，占榜单总增量的一半。
+- 增长榜前 14 个仓库中 5 个是基础模型、VLA 或世界模型，合计 428 star，接近榜单总增量的一半。
 - 宇树 UnifoLM 已形成世界模型（2025-09）、VLA（2026-01）、WLA（2026-09）三条线；智元有 ACoT-VLA 和 Genie Envisioner；星海图 54 star 增量中 44 来自 GalaxeaVLA。
 
 ### 2. 人形控制走向"动作数据 + 通用框架"
@@ -127,7 +127,7 @@
 ### 5. 发布不天然带来热度
 
 - 9 月各家共新建 11 个仓库，只有随新品发布的 unifolm-wla 和 sonic_for_a3 获得明显关注（合计 261 star），其余 9 个合计 5 star。
-- FluxVLA 在 v0.1.5 与技术报告上线后的一周（9-14 至 9-21）日均 star 约 4.6 个，是 9 月最后一周（1.7 个）的两倍多。
+- FluxVLA 在 v0.1.5 与技术报告上线后的一周（9-14 至 9-21）日均 star 约 4.4 个，是 9 月最后一周（1.4 个）的三倍。
 
 ---
 
@@ -151,7 +151,8 @@ GitHub REST API 公开数据，每日采集存档；背景信息取自 [UnifoLM-
 - star、fork 反映关注度，不等于实际使用量。
 - issue / PR 统计未区分企业内部与外部贡献者。
 - 其余 8 家无法获取逐条 star 记录（谁在什么时候点的 star），只能算到仓库级总量差，因此无法为它们构建逐日曲线；本报告不对其逐日走势作判断。
-- FluxVLA 组织的 star 期初值取自 8-26 的采集记录（主仓 631 star），而看板对它的每日采集自 09-24 起，因此"约 +143"包含了 8 月最后几天，为估算上限。其 fork / issue / PR 记录完整，8 月数据齐全。
+- FluxVLA 组织的 star 按逐条 star 记录统计，9 月 +82（主仓 FluxVLA +80）。其 fork / issue / PR 记录完整。
+- **更正（2026-12）**：初版中 LimX 9 月净增写作约 +143、FluxVLA 约 +89，是用 8-26 的采集记录作期初值估算的上限；现按逐条记录更正为 +134 和 +80，排名不变，相关数字和图表已同步更新。
 - 趋势基于一个月的数据归纳，将在后续月报中持续验证。
 
 **利益披露**

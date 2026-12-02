@@ -20,7 +20,7 @@
 | **69%** | Unitree's share of that combined gain |
 | **About half** | Share of the gain among the top 14 repositories that came from foundation models, VLA and world models |
 | **261 : 5** | Stars of the 2 new repositories launched with a product release vs. the other 9 repositories created this month, combined |
-| **3rd place** | LimX (including FluxVLA) gained about +143 stars in September, behind Unitree (846) and AgiBot (181) |
+| **3rd place** | LimX (including FluxVLA) gained 134 stars in September, behind Unitree (846) and AgiBot (181) |
 
 ## Trends this month
 
@@ -40,7 +40,7 @@
 
 ![Net star gain and growth rate in September](images/star-growth-by-company-2026-09-en.png)
 
-> Unitree leads with a net gain of 846, followed by AgiBot at 181 and LimX (including FluxVLA) at about 143. RobotEra gained 24 and PNDbotics 3; Fourier's star count did not change in September.
+> Unitree leads with a net gain of 846, followed by AgiBot at 181 and LimX (including FluxVLA) at 134. RobotEra gained 24 and PNDbotics 3; Fourier's star count did not change in September.
 
 ### Which repositories the stars went to
 
@@ -83,7 +83,7 @@ Counted by GitHub creation time (`created_at`), including forked repositories (m
 | # | Repository | Company | September +stars | Area |
 | --- | --- | --- | --- | --- |
 | 1 | [unifolm-wla](https://github.com/unitreerobotics/unifolm-wla) 🆕 | Unitree | 199 | Humanoid foundation model |
-| 2 | [FluxVLA](https://github.com/FluxVLA/FluxVLA) | LimX | ≈89 | VLA engineering platform |
+| 2 | [FluxVLA](https://github.com/FluxVLA/FluxVLA) | LimX | 80 | VLA engineering platform |
 | 3 | [unitree_mujoco](https://github.com/unitreerobotics/unitree_mujoco) | Unitree | 73 | MuJoCo simulation |
 | 4 | [unitree_rl_lab](https://github.com/unitreerobotics/unitree_rl_lab) | Unitree | 62 | RL training |
 | 5 | [sonic_for_a3](https://github.com/AgibotTech/sonic_for_a3) 🆕 | AgiBot | 62 | Humanoid whole-body control |
@@ -97,7 +97,7 @@ Counted by GitHub creation time (`created_at`), including forked repositories (m
 | 13 | [genie_sim](https://github.com/AgibotTech/genie_sim) | AgiBot | 44 | Simulation |
 | 14 | [unitree_ros2](https://github.com/unitreerobotics/unitree_ros2) | Unitree | 35 | ROS 2 |
 
-> 🆕 marks repositories created in September. Five repositories on the chart are foundation models, VLA or world models; together they gained about 437 stars, half of the chart's total.
+> 🆕 marks repositories created in September. Five repositories on the chart are foundation models, VLA or world models; together they gained 428 stars, nearly half of the chart's total.
 >
 > Releases this month: FluxVLA v0.1.5; Unitree unitree_sdk2_rs v0.2.0 / v0.3.0; AgiBot agillink_omnihand_sdk v1.1.9.
 
@@ -107,7 +107,7 @@ Counted by GitHub creation time (`created_at`), including forked repositories (m
 
 ### 1. Open source is shifting to embodied foundation models
 
-- Of the top 14 repositories on the growth chart, 5 are foundation models, VLA or world models. Together they gained about 437 stars, half of the chart's total.
+- Of the top 14 repositories on the growth chart, 5 are foundation models, VLA or world models. Together they gained 428 stars, nearly half of the chart's total.
 - Unitree's UnifoLM now has three lines: world model (2025-09), VLA (2026-01) and WLA (2026-09). AgiBot has ACoT-VLA and Genie Envisioner. Of Galaxea's 54 new stars, 44 came from GalaxeaVLA.
 
 ### 2. Humanoid control is moving to "motion data + general frameworks"
@@ -127,7 +127,7 @@ Counted by GitHub creation time (`created_at`), including forked repositories (m
 ### 5. A release does not bring attention by itself
 
 - The companies created 11 repositories in September. Only unifolm-wla and sonic_for_a3, which launched with new products, got noticeable attention (261 stars combined); the other 9 got 5 stars combined.
-- In the week after v0.1.5 and the technical report went live (09-14 to 09-21), FluxVLA gained about 4.6 stars a day, more than twice the rate in the last week of September (1.7).
+- In the week after v0.1.5 and the technical report went live (09-14 to 09-21), FluxVLA gained about 4.4 stars a day, three times the rate in the last week of September (1.4).
 
 ---
 
@@ -151,7 +151,8 @@ The calendar month of September 2026 (Beijing time). Net star gain is the differ
 - Stars and forks measure attention, not actual usage.
 - Issue and PR counts do not separate company staff from outside contributors.
 - Per-star records (who starred and when) are not available for the other 8 companies, so only repository-level differences can be computed. No daily curve can be built for them, and this report makes no claim about their day-by-day movement.
-- The starting star count of the FluxVLA organisation is taken from a record collected on 08-26 (631 stars on the main repository), while daily collection for it only began on 09-24. The "about +143" therefore includes the last days of August and is an upper-bound estimate. Its fork, issue and PR records are complete, including August.
+- Stars for the FluxVLA organisation are counted from individual star records: +82 in September (+80 on the FluxVLA repository). Its fork, issue and PR records are complete.
+- **Correction (2026-12)**: the first version gave LimX about +143 and FluxVLA about +89. Those were upper-bound estimates using a record from 08-26 as the starting value. They are now corrected to +134 and +80 from the individual records; the ranking is unchanged, and the figures and charts have been updated.
 - The trends are drawn from one month of data and will be tested in later reports.
 
 **Disclosure**
