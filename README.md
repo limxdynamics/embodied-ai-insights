@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-CC%20BY%204.0-2f6feb" alt="License: CC BY 4.0"></a>
-  <a href="monthly-report/2026-10/README.md"><img src="https://img.shields.io/badge/%E6%9C%80%E6%96%B0%E4%B8%80%E6%9C%9F-2026--10-2f6feb" alt="最新一期 2026-10"></a>
+  <a href="monthly-report/2026-11/README.md"><img src="https://img.shields.io/badge/%E6%9C%80%E6%96%B0%E4%B8%80%E6%9C%9F-2026--11-2f6feb" alt="最新一期 2026-11"></a>
   <img src="https://img.shields.io/badge/%E6%95%B0%E6%8D%AE-GitHub%20REST%20API-2f6feb" alt="数据：GitHub REST API">
   <img src="https://img.shields.io/badge/%E8%BF%BD%E8%B8%AA-13%20%E5%AE%B6%E4%BC%81%E4%B8%9A-2f6feb" alt="追踪 13 家企业">
   <a href="https://github.com/limxdynamics/limxdynamics/blob/main/doc/wechat_qr.png"><img src="https://img.shields.io/badge/%E5%BE%AE%E4%BF%A1-%E5%BC%80%E5%8F%91%E8%80%85%E7%A4%BE%E5%8C%BA-07C160?logo=wechat&logoColor=white" alt="微信开发者社区"></a>
@@ -29,6 +29,7 @@
 
 | 期数 | 核心看点 |
 | --- | --- |
+| [2026 年 11 月](monthly-report/2026-11/README.md) | 关注集中在没买机器也能用的仓库：仿真平台 genie_sim 一个占 28%；只服务已购用户的灵巧手配套几乎没有 star；用户在等新机型的关节参数、CAD 等资料 |
 | [2026 年 10 月](monthly-report/2026-10/README.md) | 论文代码起量最快，但 VLA 热度退得也快；57% 的新增 star 来自老仓库；用户最常拿去用的是仿真、训练与 SDK（本期起改版） |
 | [2026 年 9 月](monthly-report/2026-09/README.md) | 基础模型成为开源增长主力；人形控制走向"动作数据 + 通用框架"；新仓库需配合宣发才能获得关注 |
 

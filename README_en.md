@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-CC%20BY%204.0-2f6feb" alt="License: CC BY 4.0"></a>
-  <a href="monthly-report/2026-10/README_en.md"><img src="https://img.shields.io/badge/latest%20issue-2026--10-2f6feb" alt="Latest issue 2026-10"></a>
+  <a href="monthly-report/2026-11/README_en.md"><img src="https://img.shields.io/badge/latest%20issue-2026--11-2f6feb" alt="Latest issue 2026-11"></a>
   <img src="https://img.shields.io/badge/data-GitHub%20REST%20API-2f6feb" alt="Data: GitHub REST API">
   <img src="https://img.shields.io/badge/tracking-13%20companies-2f6feb" alt="Tracking 13 companies">
   <a href="https://github.com/limxdynamics/limxdynamics/blob/main/doc/wechat_qr.png"><img src="https://img.shields.io/badge/WeChat-Developer%20Community-07C160?logo=wechat&logoColor=white" alt="WeChat Community"></a>
@@ -34,6 +34,7 @@ projects, plus a summary of the month's trends.
 
 | Issue | Key findings |
 | --- | --- |
+| [November 2026](monthly-report/2026-11/README_en.md) | Attention goes to repositories you can use without buying the robot: the simulation platform genie_sim alone took 28%; dexterous-hand support that only serves existing customers got almost no stars; users are waiting for joint parameters, CAD and other data on new models |
 | [October 2026](monthly-report/2026-10/README_en.md) | Paper code gains stars fastest, but VLA attention fades just as fast; 57% of new stars go to older repositories; users fork simulation, training and SDK repositories the most (new layout from this issue) |
 | [September 2026](monthly-report/2026-09/README_en.md) | Foundation models drive open-source growth; humanoid control moves to "motion data + general frameworks"; new repositories need a launch campaign to get attention |
 
