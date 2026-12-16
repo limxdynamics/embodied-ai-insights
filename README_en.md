@@ -9,6 +9,7 @@
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-CC%20BY%204.0-2f6feb" alt="License: CC BY 4.0"></a>
   <a href="monthly-report/2026-11/README_en.md"><img src="https://img.shields.io/badge/latest%20issue-2026--11-2f6feb" alt="Latest issue 2026-11"></a>
+  <a href="https://github.com/limxdynamics/embodied-ai-insights/releases/download/2026-11/embodied-ai-insights-2026-11-en.pdf"><img src="https://img.shields.io/badge/download-PDF-D9342B" alt="Download this issue as PDF"></a>
   <img src="https://img.shields.io/badge/data-GitHub%20REST%20API-2f6feb" alt="Data: GitHub REST API">
   <img src="https://img.shields.io/badge/tracking-13%20companies-2f6feb" alt="Tracking 13 companies">
   <a href="https://github.com/limxdynamics/limxdynamics/blob/main/doc/wechat_qr.png"><img src="https://img.shields.io/badge/WeChat-Developer%20Community-07C160?logo=wechat&logoColor=white" alt="WeChat Community"></a>

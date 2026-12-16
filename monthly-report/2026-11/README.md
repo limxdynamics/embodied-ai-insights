@@ -8,6 +8,8 @@
 
 # 具身智能开源观察 · 2026 年 11 月
 
+<sub>PDF 版：[中文](https://github.com/limxdynamics/embodied-ai-insights/releases/download/2026-11/embodied-ai-insights-2026-11.pdf) · [English](https://github.com/limxdynamics/embodied-ai-insights/releases/download/2026-11/embodied-ai-insights-2026-11-en.pdf)</sub>
+
 <sub>本报告由 LimX 团队撰写，数据来自 GitHub 公开 API 每日采集存档，口径与利益披露见[文末](#数据口径与披露)。</sub>
 
 ## 本月速览
