@@ -8,6 +8,8 @@
 
 # Embodied AI Open-Source Watch · October 2026
 
+<sub>PDF: [English](https://github.com/limxdynamics/embodied-ai-insights/releases/download/2026-10/embodied-ai-insights-2026-10-en.pdf) · [中文](https://github.com/limxdynamics/embodied-ai-insights/releases/download/2026-10/embodied-ai-insights-2026-10.pdf)</sub>
+
 <sub>This report is written by the LimX team from a daily archive of the public GitHub API. The method and the conflict-of-interest disclosure are at the [end](#method-and-disclosure). New layout from this issue: conclusions first, and each trend comes with its evidence.</sub>
 
 ## The month at a glance

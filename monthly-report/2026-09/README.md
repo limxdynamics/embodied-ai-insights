@@ -8,6 +8,8 @@
 
 # 具身智能开源观察 · 2026 年 9 月
 
+<sub>PDF 版：[中文](https://github.com/limxdynamics/embodied-ai-insights/releases/download/2026-09/embodied-ai-insights-2026-09.pdf) · [English](https://github.com/limxdynamics/embodied-ai-insights/releases/download/2026-09/embodied-ai-insights-2026-09-en.pdf)</sub>
+
 > **一句话速览**：开源重心从运动控制转向具身基础模型，头部集中度进一步加剧——宇树一家的 star 净增相当于其余 7 家之和的 2.2 倍。
 
 <sub>本报告由 LimX 团队撰写，数据来自 GitHub 公开 API 每日采集存档。star 净增取 2026-08-31 与 09-30 两次快照之差；fork、issue、PR 按创建时间落在 9 月统计（北京时间）。完整口径与利益披露见[文末](#数据口径与披露)。</sub>
